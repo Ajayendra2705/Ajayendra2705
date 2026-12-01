@@ -174,7 +174,7 @@ def cards():
     data = [("iicpc", "iicpc-platform", "Hosts trading engines in gVisor sandboxes, drives them with a 5,000-bot fleet at 13K requests/s, and ranks them live on latency and correctness.", ["Go", "Kubernetes", "gVisor"], "bars", GREEN),
             ("options", "Options-Pricing-Volatility-Research", "Arbitrage-free implied-volatility surface and delta-hedged backtest on real option quotes, testing the variance risk premium after costs.", ["Python", "SVI", "Greeks"], "smile", AMBER),
             ("exec", "Almgren-Chriss", "Optimal execution that splits large orders over time to balance market impact against price risk, in one and two assets.", ["Python", "Execution", "Market impact"], "exec", RED),
-            ("pairs", "Pairs-Trading", "Statistical arbitrage research: finds cointegrated pairs and trades the spread between them.", ["Python", "Cointegration", "Stat arb"], "pairs", BLUE),
+            ("pairs", "Pairs-Trading", "Cointegration test, hedge ratio and z-score signals on a stock pair, in one notebook.", ["Python", "Cointegration", "Stat arb"], "pairs", BLUE),
             ("battlecode", "Cambridge Battlecode bot", "C++ team bot for a strategy game AI competition. International ladder rank 21 of 517, with 2,300+ ranked matches.", ["C++", "Game AI", "Team of 3"], "board", VIOLET),
             ("rubik", "Rubik-s-Cube-Solver", "C++ cube simulator with 1D array, 3D array and bitboard models, solved with search and pattern databases.", ["C++", "Search", "Bitboards"], "cube", AMBER),
             ("cf", "Codeforces-Analyzer", "Timed Codeforces practice that estimates a rating from problem difficulty, solve time, attempts and hints.", ["React", "Chart.js", "Live demo"], "steps", GREEN),
